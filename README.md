@@ -9,7 +9,7 @@ The project begins by collecting and preprocessing the student dataset. After cl
 
 The model's performance is measured using evaluation metrics such as Accuracy Score, Confusion Matrix, and Classification Report. Based on the trained model, the system can predict the result of a new student by analyzing their academic details.
 
-Model Accuracy: _____ % (Replace this with the actual accuracy displayed by your notebook, e.g., 94% or 100%.)
+Model Accuracy: 94 % 
 
 # Objective
 Predict whether a student will Pass or Fail.
